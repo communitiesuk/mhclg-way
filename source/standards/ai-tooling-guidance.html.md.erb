@@ -164,7 +164,7 @@ Exactly what is in scope depends on the approval for the tool you are using. The
 are unlikely to be covered by a standard coding assistant approval, and would each need
 their own request:
 
-* system integrations of any kind, described below
+* system integrations, which are approved per connector, described below
 * uses involving OFFICIAL-SENSITIVE data or PII, where the tool's approval does not
   already cover them
 * use cases materially different from those described above
@@ -179,9 +179,10 @@ System integration means any programmatic connection between an AI coding assist
 another system, where the AI tool can read from or act on that system without a developer
 reviewing each action at the point it happens.
 
-Integrations broaden the blast radius of any mistake or compromise, so they are unlikely
-to be covered by an existing coding assistant approval, and need a separate application to
-the AI Register.
+Integrations broaden the blast radius of any mistake or compromise, so they are approved
+separately from the assistant itself, and an approval for a coding assistant does not
+extend to them. Each connector needs its own entry on the AI Register, assessed case by
+case on what it connects to and what data it reaches.
 
 What counts as a system integration:
 
