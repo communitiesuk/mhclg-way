@@ -193,11 +193,14 @@ What counts as a system integration:
 * connecting an AI tool to an external service so it can act on your behalf without you
   explicitly approving each action, for example posting to Slack or reading from Jira
   directly rather than the tool suggesting the action to you
+* connecting an AI coding assistant to a system holding production data or PII, however the
+  connection is made, including command line tools and database clients the assistant runs
+  on your behalf
 
 What is not a system integration:
 
-* a developer running an AI coding assistant locally on their device, with the developer
-  reviewing and accepting each suggestion or action
+* a developer running an AI coding assistant locally on their device, against the code they
+  are working on, reviewing and accepting each suggestion or action
 * copying output from an AI tool and manually pasting it into another system, for example
   into a Jira ticket or a pull request description
 
