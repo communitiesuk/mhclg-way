@@ -225,8 +225,15 @@ regardless of how it was produced.
 **Ask it to review its own work.** Prompting the tool to check its output, identify
 potential issues, or suggest improvements often surfaces problems before you do.
 
-**Give as much context as possible.** The more detail you provide about the codebase, the
-problem, the constraints and the expected behaviour, the better the output will be.
+**Give the context that matters.** Be specific about the problem, the constraints and the
+expected behaviour, since anything you leave out, the tool will fill in with assumptions of
+its own. More is not automatically better: long contexts make it harder for the tool to
+pick out what is relevant.
+
+**Match the model to the work.** The strongest model is not always the right one. Use a
+smaller, faster model for mechanical work such as simple edits, renames and boilerplate,
+and a stronger one for design decisions and ambiguous problems. Where a tool supports it, a
+stronger model can plan the work and hand the mechanical parts to cheaper ones.
 
 **Use it to learn, not just to receive.** Ask the tool to explain what it has generated and
 why. This builds understanding and helps you catch mistakes.
