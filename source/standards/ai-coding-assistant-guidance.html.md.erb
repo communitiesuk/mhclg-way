@@ -1,0 +1,341 @@
+---
+title: AI coding assistant guidance
+last_reviewed_on: 2026-12-02
+review_in: 1 year
+---
+
+# <%= current_page.data.title %>
+
+This page is about AI coding assistants, which carry their own approvals, training and
+rules. The first section applies to any AI tool, since approval comes first whatever you
+are using.
+
+## Any AI tool must be approved first
+
+Whatever the tool does, and whether or not it touches code, only use AI tooling that has
+been approved for use by MHCLG. Tools that have not been through approval have not been
+assessed for security or data privacy, and putting people's data into one may count as a
+data breach. The
+[AI Register](https://intranet.communities.gov.uk/news/introducing-the-mhclg-ai-register-find-request-and-get-approval-for-the-ai-tools-you-need/)
+holds the list of approved tools, and is also where you request approval for something new.
+
+Approval is specific. Each entry sets the classification of data the tool is approved for,
+so check that before you share anything with it. Before processing users' personal data
+with an AI tool, check that the privacy notice for the service you are working on says the
+tool is used.
+
+If the tool you want is not on the list, or you are not sure whether your intended use is
+covered, check with your team's AI Tooling Lead before using it.
+
+## What is an AI coding assistant?
+
+An AI coding assistant is a tool that uses artificial intelligence to help developers
+write, review, debug and navigate code. Rather than replacing developer expertise, it
+should work alongside you: suggesting code, explaining unfamiliar logic, helping diagnose
+errors, and accelerating repetitive tasks. Well known examples include GitHub Copilot,
+Google Gemini for code, and Claude Code. These tools are powered by large language models
+(LLMs) trained on large volumes of code and documentation.
+
+## Roles and responsibilities
+
+Three roles are involved in the safe use of AI coding assistants in a team. The AI
+Tooling Lead and the Lead Developer can be the same person. Each team should keep a
+record of who currently holds each role.
+
+### AI Tooling Lead
+
+Every team using AI coding assistants should have a named AI Tooling Lead. They are
+responsible for:
+
+* being the first point of contact for developers on their team with questions about AI
+  tooling, access, or appropriate use
+* maintaining the record of which developers on the team have completed the required
+  training and read this guidance
+* arranging access for developers on their team, and making sure it is removed when they
+  leave: directly where the team obtained the tool itself, or through the providing team
+  where it was issued centrally
+* where the team obtains its own tooling, such as its own API keys, owning its governance:
+  the AI Register entry, any New Requirements request, and keeping track of changes to the
+  provider's release notes and data usage policies
+* raising material issues or new use cases on the AI Register for the relevant teams to
+  review
+
+### Lead Developer
+
+The team's Lead Developer, or equivalent technical lead, is responsible for:
+
+* nominating the AI Tooling Lead for the team, or taking on the role themselves
+* supporting the AI Tooling Lead on technical questions about tooling choice and
+  integration with the team's development workflow
+* ensuring AI related practice is discussed and shared through normal team rituals such as
+  code review, retros and tech huddles
+* being the escalation point for judgement calls on data classification where the developer
+  is unsure
+
+### Individual developers
+
+Every developer using an AI coding assistant is responsible for:
+
+* completing the [required training](#required-training) before first use and sending
+  confirmation to their AI Tooling Lead
+* reading and following this guidance and the MHCLG 10 Principles of safe and responsible
+  generative AI
+* exercising judgement on what data is and is not shared with the tool, and checking with
+  their Lead Developer when unsure
+* reviewing and understanding any AI generated code they submit in a pull request. The
+  author is accountable for the code, not the reviewer
+* reviewing and understanding each command an assistant proposes when it is running in
+  agent mode and carrying out steps itself, rather than enabling blanket approval
+* knowing which files and systems the assistant can read and write on their device, and
+  keeping that access no wider than the work needs
+* raising anything unusual, unexpected, or potentially out of scope with their AI Tooling
+  Lead
+
+## Before you use AI coding assistants
+
+Before using any AI coding tool for development in MHCLG, you must complete all of the following.
+
+### Required training
+
+Complete every module marked as mandatory in both of these Civil Service Learning courses:
+
+* [Artificial Intelligence: Fundamentals](https://learn.civilservice.gov.uk/courses/3TI2CaGVQ8y8Gx06k-0Qsg)
+* [Artificial Intelligence: Understanding AI Ethics](https://learn.civilservice.gov.uk/courses/f7Sf3JPkTQiwYgr2qatDEw)
+
+### Policy and guidance
+
+Read the MHCLG
+[10 Principles of safe and responsible generative AI](https://mhclg.sharepoint.com/:u:/r/sites/MyIT2/SitePages/10-Principles-of-safe-and-responsible-generative-AI%20for%20technical%20teams.aspx?csf=1&web=1&e=pFhhVQ).
+
+### Confirm and record
+
+Once complete, send a brief email confirmation to your AI Tooling Lead, confirming you have
+read this guidance and completed the required training. This provides a lightweight record
+to evidence compliance should any issues arise later.
+
+## What data can I use with an AI coding assistant?
+
+What you can share is set by the tool. Each tool's entry on the AI Register gives the
+highest classification of data it is approved for, along with any conditions. Check that
+entry before you share anything, and treat it as the limit even where another team's
+practice appears to allow more.
+
+Approvals differ widely. Some tools are approved for publicly available code only. Others
+cover more, sometimes with conditions such as private repositories only. Personally
+identifiable information (PII) and production data need an approval that covers them
+explicitly.
+
+If you cannot find the entry, or cannot tell what it covers, share nothing beyond publicly
+available code and ask your AI Tooling Lead.
+
+Whatever the approval, never share secrets, credentials, or API keys.
+
+If you are unsure of the data classification of something you want to share, do not share
+it and check with your Lead Developer first.
+
+## What can I use an AI coding assistant for?
+
+All use must follow the MHCLG 10 Principles of safe and responsible generative AI.
+
+Approval is granted per tool, and can be scoped to a particular team. An entry may also
+name specific use cases. Check the AI Register entry for the tool you are using to see what
+its approval covers. The examples below are illustrative, not a list of approved uses.
+
+**Writing code**
+
+* generating code to accelerate delivery across features, tests, and boilerplate
+* pair programming to work through implementation decisions
+* surfacing language and framework specific best practices inline
+* experimental or exploratory projects
+
+**Reviewing code**
+
+* assisting reviewers in spotting issues, inconsistencies, and improvements before human
+  sign-off
+* fine-tuning review behaviour via a config file in the repo
+
+**Debugging code**
+
+* pasting stack traces or logs, including during incident response, to get explanations of
+  failures, likely causes and suggested fixes, redacting any PII manually before pasting
+
+**Navigating codebases**
+
+* explaining unfamiliar or legacy code to reduce onboarding and context switching time
+* understanding how different parts of the codebase relate to each other
+
+## What is not in scope
+
+Exactly what is in scope depends on the approval for the tool you are using. The following
+are unlikely to be covered by a standard coding assistant approval, and would each need
+their own request:
+
+* [system integrations](#what-do-we-mean-by-system-integration), which are approved per
+  connector
+* uses involving OFFICIAL-SENSITIVE data or PII, where the tool's approval does not
+  already cover them
+* automating AI code deployment into production without human review
+* use outside of work for MHCLG
+
+If you have a new use case in mind, speak to your AI Tooling Lead in the first instance.
+
+## What do we mean by system integration?
+
+System integration means any programmatic connection between an AI coding assistant and
+another system, where the AI tool can read from or act on that system without a developer
+reviewing each action at the point it happens.
+
+Integrations broaden the blast radius of any mistake or compromise, so they are approved
+separately from the assistant itself, and an approval for a coding assistant does not
+extend to them. Each connector needs its own entry on the AI Register, assessed case by
+case on what it connects to and what data it reaches.
+
+What counts as a system integration:
+
+* using an AI tool as part of a product or service, for example calling an AI API from
+  application code to power a feature for end users
+* running an AI agent against a repository on a schedule or trigger, for example automated
+  vulnerability scanning, dependency updates, or code review bots that operate without a
+  developer in the loop
+* connecting an AI tool to an external service so it can act on your behalf without you
+  explicitly approving each action, for example posting to Slack or reading from Jira
+  directly rather than the tool suggesting the action to you
+* connecting an AI coding assistant to a system holding production data or PII, however the
+  connection is made, including command line tools and database clients the assistant runs
+  on your behalf
+
+What is not a system integration:
+
+* a developer running an AI coding assistant locally on their device, against the code they
+  are working on, reviewing and accepting each suggestion or action
+* copying output from an AI tool and manually pasting it into another system, for example
+  into a Jira ticket or a pull request description
+
+If you are planning something that sits between these examples, or you are not sure which
+side of the line you are on, speak to your AI Tooling Lead before starting.
+
+## Best practice
+
+AI coding assistants can be powerful productivity tools, but they require critical
+engagement to be used effectively and safely. The following practices are strongly
+recommended.
+
+**Do not trust output blindly.** AI generated code can look correct but contain subtle bugs,
+security issues, or incorrect logic. Always review what is produced before accepting it.
+
+**Review and understand before you accept.** If you cannot explain what the generated code
+does, do not use it. You are accountable for everything that goes into a pull request,
+regardless of how it was produced.
+
+**Ask it to review its own work.** Prompting the tool to check its output, identify
+potential issues, or suggest improvements often surfaces problems before you do.
+
+**Give the context that matters.** Be specific about the problem, the constraints and the
+expected behaviour, since anything you leave out, the tool will fill in with assumptions of
+its own. More is not automatically better: long contexts make it harder for the tool to
+pick out what is relevant.
+
+**Match the model to the work.** The strongest model is not always the right one. Use a
+smaller, faster model for mechanical work such as simple edits, renames and boilerplate,
+and a stronger one for design decisions and ambiguous problems. Where a tool supports it, a
+stronger model can plan the work and hand the mechanical parts to cheaper ones.
+
+**Put shared context in the repository.** A project configuration file, such as AGENTS.md,
+gives every developer and every assistant the same starting context, so conventions do not
+have to be re-explained in each session. What goes in it is for each team to decide. For
+recurring areas of work, such as code review or accessibility, consider shared instruction
+files the team can reuse.
+
+**Use it to learn, not just to receive.** Ask the tool to explain what it has generated and
+why. This builds understanding and helps you catch mistakes.
+
+**Verify facts and references.** AI tools can hallucinate, inventing function names, library
+versions, or behaviours that do not exist. Always verify against official documentation.
+
+**Keep prompts and context free of sensitive data.** Review
+[what data you can use](#what-data-can-i-use-with-an-ai-coding-assistant) before sharing
+any code or context with the tool.
+
+**Human review is mandatory.** All AI generated output must be peer reviewed before it is
+merged or used. As the developer raising the pull request, you are responsible for reviewing
+and understanding any AI generated code before it is submitted, regardless of how it was
+generated. The responsibility for validating AI generated code sits with the author, not the
+reviewer. At least one additional reviewer must then approve it as part of the standard
+[pull request process](/standards/pull-requests.html).
+
+## Ongoing governance
+
+* use of AI tooling across the department is monitored, including which tools are in use
+  and whether they have been approved
+* responsibility follows provision: where tooling is provided centrally the providing team
+  holds the AI Register entry and manages access, and where a team obtains its own it holds
+  those responsibilities itself
+* release notes and data usage policies may be monitored for material changes by the team
+  that provides the tool
+* changes to this guidance, and expectations around AI tooling, can be shaped through the
+  Technology Community of Practice (TCOP)
+
+## Summary checklist
+
+Before using an AI coding assistant for the first time, confirm you have:
+
+* completed every required module in Artificial Intelligence: Fundamentals and Artificial
+  Intelligence: Understanding AI Ethics on Civil Service Learning
+* read the MHCLG 10 Principles of safe and responsible generative AI
+* sent an email confirmation to your AI Tooling Lead
+* understood what data can and cannot be shared with the tool
+* understood that all AI generated code must be peer reviewed before merging
+
+## How to get access
+
+Access to AI coding assistants requires approval and is not self-serve. Even if the same
+tool and the same use case have already been approved for another team, you may still need
+to make a new request for your own team.
+
+### GitHub Copilot
+
+MHCLG is running a pilot (accurate as of September 2026), and access will start rolling
+out more widely if it succeeds.
+
+### Claude Code
+
+The [MHCLG AI Gateway](https://mhclgdigital.blog.gov.uk/2026/09/15/the-mhclg-ai-gateway-enabling-more-effective-and-safer-adoption-of-ai-in-our-digital-services/)
+is not currently an open route to Claude Code. Existing access was granted on a trial
+pilot basis, and the pilot is not taking new people (accurate as of November 2026).
+
+### Any other tool
+
+A new tool, or an existing tool used in a new way or obtained from a new source, needs a
+request on the AI Register. Your AI Tooling Lead can submit this on your behalf.
+
+You will also need Cyber approval via a New Requirements request in ServiceNow, as that is
+required before the tool can be installed on MHCLG devices.
+
+## Additional learning
+
+These courses are available for developers who want to deepen their understanding of AI
+beyond the required training. All are free.
+
+**Anthropic Academy**
+
+* [Claude Code 101](https://anthropic.skilljar.com/claude-code-101)
+
+**Microsoft Learn**
+
+* [GitHub Copilot Fundamentals: Part 1](https://learn.microsoft.com/en-us/training/paths/copilot/)
+* [GitHub Copilot Fundamentals: Part 2](https://learn.microsoft.com/en-us/training/paths/gh-copilot-2/)
+
+**Civil Service Learning**
+
+* [Artificial Intelligence: Fundamentals](https://learn.civilservice.gov.uk/courses/3TI2CaGVQ8y8Gx06k-0Qsg)
+* [Artificial Intelligence: Understanding AI Ethics](https://learn.civilservice.gov.uk/courses/f7Sf3JPkTQiwYgr2qatDEw)
+* [Artificial Intelligence: Generative AI Tools and Applications](https://learn.civilservice.gov.uk/courses/bjJYREYAS-SAnsrg9HVaGQ)
+* [Artificial Intelligence: Working with Large Language Models](https://learn.civilservice.gov.uk/courses/hSsuur6CR-K_-QsXhUxO0Q)
+* [Artificial Intelligence: Technical Curriculum](https://learn.civilservice.gov.uk/courses/tULvvOtbQaGmjLo9bazHtQ)
+* [Artificial Intelligence: Machine Learning and Deep Learning](https://learn.civilservice.gov.uk/courses/Bv0vdvyaQ7GuzX2Qgg46oA)
+* [Artificial Intelligence: Natural Language Processing and Speech Recognition](https://learn.civilservice.gov.uk/courses/yBJYpdlUSEmpVWi1YLImUw)
+* [Artificial Intelligence: Computer Vision](https://learn.civilservice.gov.uk/courses/OMT6z8o0S9yhQaIP8dbTQg)
+* [Artificial Intelligence: The Business Value of AI](https://learn.civilservice.gov.uk/courses/oPEgywmEQumlVAmXlgnRqw)
+* [Artificial Intelligence for All: Part 1, An Introduction to AI in the Civil Service](https://learn.civilservice.gov.uk/courses/J0zd03KuTOKDmt7eqrZPuw)
+* [Artificial Intelligence for All: Part 2, Building Practical AI Skills in the Civil Service](https://learn.civilservice.gov.uk/courses/lgiIAbrmRuKBRn-UQzaZ5w)
+* [Artificial Intelligence for All: An SCS Pathway](https://learn.civilservice.gov.uk/courses/HhqbQFcVTTyKUYczVT6Exw)
